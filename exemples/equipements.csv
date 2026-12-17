@@ -1,0 +1,10 @@
+# Export fictif : les adresses viennent de la plage 00-00-5E-00-53-xx,
+# réservée à la documentation par l'IANA (RFC 7042). Aucune donnée réelle.
+00:00:5e:00:53:01;Imprimante accueil
+00-00-5E-00-53-02;Téléphone IP salle de réunion
+0000.5e00.5303;Téléphone IP direction
+00005E005304;Badgeuse entrée
+00:00:5e:00:53:01;Imprimante accueil (saisie en double)
+01:00:5e:00:00:fb;Adresse multicast copiée par erreur
+02:00:5e:10:20:30;Portable invité (MAC aléatoire)
+00:00:5e:00:53;Adresse tronquée
